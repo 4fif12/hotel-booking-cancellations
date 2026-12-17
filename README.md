@@ -15,7 +15,7 @@ The full write-up is in the report (PDF, submitted on Canvas). All the code and 
 
 The original paper describing the hotel data: Antonio, N., de Almeida, A. and Nunes, L. (2019) "Hotel booking demand datasets", *Data in Brief*, 22, pp. 41-49. https://doi.org/10.1016/j.dib.2018.11.126
 
-The notebook downloads both files into `data/` the first time it runs, so nothing has to be downloaded by hand. `data/` is in `.gitignore`.
+The notebook reads both files straight from these URLs, so nothing has to be downloaded by hand.
 
 ## How to run
 
@@ -40,8 +40,8 @@ Random seeds are fixed (`SEED = 42`), so the numbers should come out the same.
 
 1. Collecting the data (two sources)
 2. Cleaning: missing values, impossible rows, country codes, joining the ISO regions
-3. EDA: charts, a correlation matrix, chi-square tests with Cramér's V, Mann-Whitney U for lead time
-4. Cancellation prediction: logistic regression, decision tree, random forest and gradient boosting against a baseline, 5-fold cross-validation, a grid search for the random forest, a 2017 test set, a leakage check on the country column, feature importances and choosing a threshold for the business
+3. EDA: charts, a correlation matrix, chi-square tests
+4. Cancellation prediction: logistic regression, decision tree and random forest against a baseline, 5-fold cross-validation, a grid search for the random forest, a 2017 test set, a leakage check on the country column, feature importances and choosing a threshold for the business
 5. Guest segments with k-means (elbow and silhouette to choose k)
 6. Association rules with Apriori (mlxtend)
 7. Findings, recommendations and limitations
